@@ -31,6 +31,8 @@ export interface Excepcion {
   /** Hora distinta de la de la rutina ese día (p. ej. salida a las 14:00). */
   hora?: string;
   nota?: string;
+  /** Sustituye al detalle de la tarea ese día. */
+  detalle?: string;
 }
 
 /** Festivo o día sin cole: no se aplica la rutina semanal. */

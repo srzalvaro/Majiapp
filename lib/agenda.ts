@@ -27,6 +27,7 @@ export function agendaDe(fecha: string): TareaDia[] {
                 horaRutina: ex.hora && ex.hora !== t.hora ? t.hora : undefined,
                 responsables: ex.responsables ?? t.responsables,
                 modificada: true,
+                detalle: ex.detalle ?? t.detalle,
                 nota: ex.nota ?? null,
               }
             : { ...t, key: `r:${t.id}`, modificada: false, nota: null };
